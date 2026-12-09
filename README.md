@@ -194,6 +194,19 @@ The project was developed collaboratively by a four-member team, with separate r
 The `main` branch currently contains the backend implementation. The integrated frontend and backend application is maintained in another branch of this repository.
 
 ---
+## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](docs/images/dashboard.png)
+
+### Document Analysis
+![Document Analysis](docs/images/document-analysis.png)
+
+### RAG Chatbot
+![RAG Chatbot](docs/images/rag-chatbot.png)
+
+### Clause Analysis
+![Clause Analysis](docs/images/clause-analysis.png)
 
 ## Academic Project
 
