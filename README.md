@@ -208,6 +208,14 @@ The `main` branch currently contains the backend implementation. The integrated 
 ### Clause Analysis
 ![Clause Analysis](docs/images/clause-analysis.png)
 
+## 🏗️ System Architecture
+
+Legalyze follows a three-layer architecture consisting of
+a document processing engine, an AI analysis agent, and
+a structure-aware question-answering assistant.
+
+![Legalyze System Architecture](docs/images/legalyze-architecture.jpeg)
+
 ## Academic Project
 
 **Project:** Legalyze — AI-Powered Legal Contract Analysis  
